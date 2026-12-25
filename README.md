@@ -1,12 +1,12 @@
-# JavaScriptゲーム レベル2
+# JavaScriptゲーム作成 レベル2
 ## 対象
-JavaScriptゲーム レベル1を修了した方
+JavaScriptゲーム作成 レベル1を修了した方
 
 ## 想定学習時間
 8時間程度
 
 ## 前提
-* JavaScriptゲーム　レベル1を修了した方
+* JavaScriptゲーム作成　レベル1を修了した方
 * JavaScriptの基本的な文法を把握している
 * JavaScriptを利用した簡単なゲームを作成できる
 
